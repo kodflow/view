@@ -417,7 +417,7 @@ intent_analysis:
 
 ---
 
-## Phase 4.0: Auto-Describe (PR-Agent inspired)
+## Phase 4.0: Auto-Describe
 
 **Generate description if PR/MR is empty or insufficient:**
 
@@ -578,7 +578,6 @@ feedback_collection:
 |----------|------|-------|----------|
 | Human | Question | 2 | HIGH |
 | Human | Comment | 3 | MEDIUM |
-| AI (qodo) | Suggestion | 3 | EXTRACT |
 
 ---
 
