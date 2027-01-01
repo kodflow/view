@@ -135,8 +135,7 @@ reviews:
       - "draft"
     labels: []
     drafts: false
-    base_branches:
-      - "main"
+    base_branches: ["^develop$"]
 
   # ─── Finishing Touches ────────────────────────────────────────────────────
 
