@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "exceptions": [
+    {"rule": "extra-workflow", "workflow": ".github/workflows/docker-images.yml", "reason": "disabled by hand since the end of September; move it to ci.yml the day it is enabled again"}
+  ]
+}
