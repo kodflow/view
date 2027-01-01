@@ -3,7 +3,8 @@
 
 ## Purpose
 
-CI/CD automation for the devcontainer template. No CI runs on pull requests: they go to
+CI/CD automation for the devcontainer template. No build or test CI runs on pull requests (the
+`post-commit` gate does): they go to
 `develop`, and `main` only receives its promotion (kodflow/post-commit, version 2,
 `.github/flow-policy.json`). `docker-images.yml` is disabled by hand since September 2026.
 
